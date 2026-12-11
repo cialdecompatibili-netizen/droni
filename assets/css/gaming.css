@@ -85,9 +85,7 @@
 /* Card categorie home (automatiche, _includes/home-categorie.html): 3 per riga, 2 tablet, 1 mobile */
 .gc-cats{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.6rem}
 .gc-cat{position:relative;display:flex;flex-direction:column;gap:.45rem;padding:1.5rem 1.4rem;background:#fff;border:1px solid var(--gc-line);border-radius:14px;color:var(--gc-ink);text-decoration:none;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
-.gc-cat::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:var(--gc-acc);transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
 .gc-cat:hover,.gc-cat:focus-visible{transform:translateY(-6px);border-color:var(--gc-acc);box-shadow:0 14px 30px rgba(14,17,22,.12);background:var(--gc-acc-s)}
-.gc-cat:hover::before,.gc-cat:focus-visible::before{transform:scaleX(1)}
 .gc-cat-ico{font-size:2rem;line-height:1;transition:transform .25s ease}
 .gc-cat:hover .gc-cat-ico{transform:scale(1.18) rotate(-6deg)}
 .gc-cat b{font-family:var(--gc-head);font-size:1.15rem;line-height:1.25}
@@ -97,4 +95,4 @@
 .gc-cat:hover .gc-cat-go i{transform:translateX(6px)}
 @media(max-width:900px){.gc-cats{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:560px){.gc-cats{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){.gc-cat,.gc-cat *,.gc-cat::before{transition:none!important}.gc-cat:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.gc-cat,.gc-cat *{transition:none!important}.gc-cat:hover{transform:none}}
