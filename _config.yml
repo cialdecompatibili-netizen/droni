@@ -42,9 +42,9 @@ search: true
 
 # SEO globale
 author:
-  name: "Nome autore"
-  avatar: "/assets/images/autore-segnaposto.svg"
-  bio: "Scrivi qui una breve presentazione dell'autore o del sito: chi sei, di cosa ti occupi e come contattarti."
+  name: "La redazione"
+  avatar: "/assets/images/autrice-droni.webp"
+  bio: "Guide semplici sui droni: come scegliere il primo, regole di volo, batterie e accessori. Hai un dubbio? Scrivici."
   links:
     - label: "Contatti"
       icon: "fas fa-fw fa-envelope"
