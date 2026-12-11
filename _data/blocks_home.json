@@ -6,6 +6,12 @@
     "html": "<div class=\"gc\"><section class=\"ent-hero\"><div class=\"gc-wrap gc-hero-in\"><div><p class=\"gc-eyebrow\">Droni per foto, video e lavoro</p><h1 class=\"gc-h1\">Il drone giusto, <em>senza giri di parole.</em></h1><p class=\"gc-lead\">Dal primo drone ai modelli per ispezioni e mappatura: ti diciamo cosa serve davvero per quello che devi fare, e cosa no.</p><div class=\"gc-act\"><a class=\"gc-btn gc-btn-a\" href=\"__BASEURL__/negozio/\">Vai al negozio</a><a class=\"gc-btn gc-btn-o\" href=\"__BASEURL__/blog/\">Guide e regole</a></div></div><div class=\"ent-cycle\"><div><b>Scegli cosa vuoi fare</b><span>Foto, vlog, lavoro o solo provare</span></div><div><b>Confronta i modelli</b><span>Prezzi chiari, casi d&#39;uso in due righe</span></div><div><b>Ordini online</b><span>Spedizione e assistenza in italiano</span></div><div><b>Voli in regola</b><span>Ti spieghiamo registrazione e assicurazione</span></div></div></div></section></div>"
   },
   {
+    "id": "categorie",
+    "nome": "Categorie (automatico)",
+    "enabled": true,
+    "html": ""
+  },
+  {
     "id": "contesto",
     "nome": "Il contesto",
     "enabled": true,

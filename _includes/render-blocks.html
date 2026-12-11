@@ -12,6 +12,7 @@
 {% if page.lang and page.lang != "it" %}{% assign lb = site.data.i18n[page.lang][include.data] %}{% if lb %}{% assign blocks = lb %}{% endif %}{% endif %}
 {% for block in blocks %}{% if block.enabled %}
 {% if block.id == 'features' and site.servizi.size > 0 %}{% include home-servizi.html %}
+{% elsif block.id == 'categorie' %}{% include home-categorie.html %}
 {% elsif block.id == 'progetti' %}{% include home-progetti.html %}
 {% else %}{{ block.html | replace: '__BASEURL__', site.baseurl }}{% endif %}
 {% endif %}{% endfor %}

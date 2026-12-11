@@ -1,0 +1,15 @@
+{%- comment -%} GUIDA-SVILUPPO: card categorie della home, AUTOMATICHE. Legge _data/catalogo.json > categorie e mostra solo quelle senza "genitore" (le principali), max 3 per riga. Aggiungi/togli una categoria dal catalogo e la home si aggiorna da sola. Chiamata da render-blocks.html per il blocco con id "categorie" (il suo campo html resta vuoto). Stile: .gc-cat* in assets/css/gaming.css {%- endcomment -%}
+{%- assign hc_all = site.data.catalogo.categorie -%}
+<div class="gc"><section class="gc-sec" id="categorie"><div class="gc-wrap">
+<p class="gc-eyebrow">Categorie</p>
+<h2 class="gc-h2">Scegli il tipo di drone</h2>
+<div class="gc-cats">
+{%- for c in hc_all -%}{%- unless c.genitore -%}
+<a class="gc-cat" href="{{ '/negozio/categoria/' | append: c.id | append: '/' | relative_url }}">
+<span class="gc-cat-ico" aria-hidden="true">{{ c.icona }}</span>
+<b>{{ c.nome }}</b>
+<span class="gc-cat-d">{{ c.descrizione }}</span>
+<span class="gc-cat-go">Scopri <i aria-hidden="true">&rarr;</i></span>
+</a>
+{%- endunless -%}{%- endfor -%}
+</div></div></section></div>
